@@ -1,0 +1,8 @@
+sentence-transformers
+faiss-cpu
+pymupdf
+openai
+streamlit
+python-dotenv
+numpy
+tesseract
