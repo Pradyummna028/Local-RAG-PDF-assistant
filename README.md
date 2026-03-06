@@ -2,9 +2,9 @@
 
 Local AI system that allows users to ask questions from PDFs using Retrieval Augmented Generation (RAG).
 
-• Built a PDF Question Answering system using vector search and local LLM inference via Ollama
-• Implemented document chunking, embedding generation, and semantic retrieval.
-• Developed interactive UI using Streamlit with ~1 second response time
+- Built a PDF Question Answering system using vector search and local LLM inference via Ollama
+- Implemented document chunking, embedding generation, and semantic retrieval.
+- Developed interactive UI using Streamlit with ~1 second response time
 
 ## Tech Stack
 
